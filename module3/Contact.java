@@ -1,3 +1,5 @@
+package module3;
+
 public class Contact {
 
     private final String name;
